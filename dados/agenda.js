@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-11-29",
+ "atualizadoEm": "2026-11-30",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-11-29"
+  "ate": "2026-11-30"
  },
  "dias": {
   "2023-01-01": [
@@ -35512,6 +35512,32 @@ window.AGENDA = {
     "Chegada a Brasília",
     "Base Aérea de Brasília",
     "chegada-a-brasilia"
+   ]
+  ],
+  "2026-11-30": [
+   [
+    "09h30",
+    "Ministro das Relações Exteriores, Mauro Vieira",
+    "Palácio da Alvorada",
+    "ministro-das-relacoes-exteriores-mauro-vieira"
+   ],
+   [
+    "14h40",
+    "Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick",
+    "Palácio do Planalto",
+    "secretario-especial-para-assuntos-juridicos-da-casa-civil-marcelo-weick"
+   ],
+   [
+    "15h00",
+    "Ato Brasil pela Igualdade Racial",
+    "Palácio do Planalto",
+    "ato-brasil-pela-igualdade-racial"
+   ],
+   [
+    "17h00",
+    "Ministro da Fazenda, Dario Durigan",
+    "Palácio do Planalto",
+    "ministro-da-fazenda-dario-durigan"
    ]
   ]
  }
