@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-11-30",
+ "atualizadoEm": "2026-12-01",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-11-30"
+  "ate": "2026-12-01"
  },
  "dias": {
   "2023-01-01": [
@@ -35534,10 +35534,68 @@ window.AGENDA = {
     "ato-brasil-pela-igualdade-racial"
    ],
    [
-    "17h00",
+    "17h30",
+    "Ministra da Cultura, Margareth Menezes",
+    "Palácio do Planalto",
+    "ministra-da-cultura-margareth-menezes"
+   ],
+   [
+    "18h00",
+    "Vice-Presidente da República Geraldo Alckmin",
+    "Palácio do Planalto",
+    "vice-presidente-da-republica-geraldo-alckmin"
+   ],
+   [
+    "18h30",
     "Ministro da Fazenda, Dario Durigan",
     "Palácio do Planalto",
     "ministro-da-fazenda-dario-durigan"
+   ]
+  ],
+  "2026-12-01": [
+   [
+    "10h00",
+    "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
+    "Palácio da Alvorada",
+    "chefe-do-gabinete-pessoal-do-presidente-da-republica-oswaldo-malatesta"
+   ],
+   [
+    "10h45",
+    "Velório do ex-Presidente do Senado Federal, Eunício Oliveira",
+    "Congresso Nacional",
+    "velorio-do-ex-presidente-do-senado-federal-eunicio-oliveira"
+   ],
+   [
+    "11h30",
+    "Presidente do Tribunal de Contas da União, Vital do Rêgo Filho, e Ministro do Tribunal de Contas da União, Jorge Oliveira",
+    "Palácio da Alvorada",
+    "presidente-do-tribunal-de-contas-da-uniao-vital-do-rego-filho-e-ministro-do-tribunal-de-contas-da-uniao-jorge-oliveira"
+   ],
+   [
+    "15h30",
+    "Ministra da Casa Civil, Miriam Belchior",
+    "Palácio da Alvorada",
+    "ministra-da-casa-civil-miriam-belchior"
+   ]
+  ],
+  "2026-12-02": [
+   [
+    "10h00",
+    "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
+    "Palácio da Alvorada",
+    "chefe-do-gabinete-pessoal-do-presidente-da-republica-oswaldo-malatesta"
+   ],
+   [
+    "11h00",
+    "Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick",
+    "Palácio da Alvorada",
+    "secretario-especial-para-assuntos-juridicos-da-casa-civil-marcelo-weick"
+   ],
+   [
+    "15h00",
+    "Assinatura do Projeto de Lei que institui o Processo Administrativo Antifacção no Serviço Público",
+    "Palácio do Planalto",
+    "assinatura-do-projeto-de-lei-que-institui-o-processo-administrativo-antifaccao-no-servico-publico"
    ]
   ]
  }
