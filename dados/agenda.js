@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-01",
+ "atualizadoEm": "2026-12-03",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-01"
+  "ate": "2026-12-03"
  },
  "dias": {
   "2023-01-01": [
@@ -35596,6 +35596,26 @@ window.AGENDA = {
     "Assinatura do Projeto de Lei que institui o Processo Administrativo Antifacção no Serviço Público",
     "Palácio do Planalto",
     "assinatura-do-projeto-de-lei-que-institui-o-processo-administrativo-antifaccao-no-servico-publico"
+   ]
+  ],
+  "2026-12-03": [
+   [
+    "11h00",
+    "Sessão Solene do Congresso Nacional para a Promulgação da Proposta de Emenda à Constituição da Segurança Pública",
+    "Plenário do Senado Federal",
+    "sessao-solene-do-congresso-nacional-para-a-promulgacao-da-proposta-de-emenda-a-constituicao-da-seguranca-publica"
+   ],
+   [
+    "18h00",
+    "Partida para Montevidéu",
+    "Base Aérea de Brasília",
+    "partida-para-montevideu"
+   ],
+   [
+    "21h00",
+    "Chegada a Montevidéu",
+    "Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco",
+    "chegada-a-montevideu"
    ]
   ]
  }
