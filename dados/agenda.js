@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-03",
+ "atualizadoEm": "2026-12-04",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-03"
+  "ate": "2026-12-04"
  },
  "dias": {
   "2023-01-01": [
@@ -35616,6 +35616,50 @@ window.AGENDA = {
     "Chegada a Montevidéu",
     "Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco",
     "chegada-a-montevideu"
+   ]
+  ],
+  "2026-12-04": [
+   [
+    "09h00",
+    "Reunião bilateral com o Presidente da República do Paraguai, Pedro Alliana",
+    "local de hospedagem",
+    "reuniao-bilateral-com-o-presidente-da-republica-do-paraguai-pedro-alliana"
+   ],
+   [
+    "10h00",
+    "Fotografias oficiais dos Presidentes do Mercosul, Países Associados e Convidados Especiais",
+    "Edifício Mercosul",
+    "fotografias-oficiais-dos-presidentes-do-mercosul-paises-associados-e-convidados-especiais"
+   ],
+   [
+    "10h10",
+    "Sessão Plenária da 69.ª Cúpula de Presidentes do Mercosul, Países Associados e Convidados Especiais",
+    "Salón de los Plenarios",
+    "sessao-plenaria-da-69-a-cupula-de-presidentes-do-mercosul-paises-associados-e-convidados-especiais"
+   ],
+   [
+    "13h00",
+    "Reunião com o Presidente da República Oriental do Uruguai, Yamandú Orsi",
+    "Edifício Mercosul, Sala de Conferências",
+    "reuniao-com-o-presidente-da-republica-oriental-do-uruguai-yamandu-orsi"
+   ],
+   [
+    "14h30",
+    "Ato público popular de entrega do Prêmio Pepe Mujica para Integração e Democracia ao Presidente da República",
+    "Prefeitura de Montevidéu, Esplanada do Palácio Municipal",
+    "ato-publico-popular-de-entrega-do-premio-pepe-mujica-para-integracao-e-democracia-ao-presidente-da-republica"
+   ],
+   [
+    "16h30",
+    "Partida para São Paulo",
+    "Base Aérea n.º 1 de Montevidéu, Aeroporto Internacional de Carrasco",
+    "partida-para-sao-paulo"
+   ],
+   [
+    "19h00",
+    "Chegada a São Paulo",
+    "Aeroporto de Congonhas – São Paulo",
+    "chegada-a-sao-paulo"
    ]
   ]
  }
