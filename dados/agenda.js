@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-07",
+ "atualizadoEm": "2026-12-08",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-07"
+  "ate": "2026-12-08"
  },
  "dias": {
   "2023-01-01": [
@@ -35674,6 +35674,20 @@ window.AGENDA = {
     "Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick",
     "Palácio da Alvorada",
     "secretario-especial-para-assuntos-juridicos-da-casa-civil-marcelo-weick"
+   ],
+   [
+    "15h00",
+    "Ministra da Casa Civil, Miriam Belchior",
+    "Palácio da Alvorada",
+    "ministra-da-casa-civil-miriam-belchior"
+   ]
+  ],
+  "2026-12-08": [
+   [
+    "10h00",
+    "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
+    "Palácio da Alvorada",
+    "chefe-do-gabinete-pessoal-do-presidente-da-republica-oswaldo-malatesta"
    ],
    [
     "15h00",
