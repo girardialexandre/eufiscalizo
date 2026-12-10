@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-09",
+ "atualizadoEm": "2026-12-10",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-09"
+  "ate": "2026-12-10"
  },
  "dias": {
   "2023-01-01": [
@@ -35694,6 +35694,14 @@ window.AGENDA = {
     "Ministra da Casa Civil, Miriam Belchior",
     "Palácio da Alvorada",
     "ministra-da-casa-civil-miriam-belchior"
+   ]
+  ],
+  "2026-12-10": [
+   [
+    "17h00",
+    "Solenidade de Diplomação dos eleitos para os cargos de Presidente e Vice-Presidente da República",
+    "Plenário do Tribunal Superior Eleitoral",
+    "solenidade-de-diplomacao-dos-eleitos-para-os-cargos-de-presidente-e-vice-presidente-da-republica"
    ]
   ]
  }
