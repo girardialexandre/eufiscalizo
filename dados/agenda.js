@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-12",
+ "atualizadoEm": "2026-12-13",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-12"
+  "ate": "2026-12-13"
  },
  "dias": {
   "2023-01-01": [
@@ -35702,6 +35702,14 @@ window.AGENDA = {
     "Solenidade de Diplomação dos eleitos para os cargos de Presidente e Vice-Presidente da República",
     "Plenário do Tribunal Superior Eleitoral",
     "solenidade-de-diplomacao-dos-eleitos-para-os-cargos-de-presidente-e-vice-presidente-da-republica"
+   ]
+  ],
+  "2026-12-13": [
+   [
+    "10h30",
+    "Partida para Miami, Estados Unidos da América",
+    "Base Aérea de Brasília",
+    "partida-para-miami-estados-unidos-da-america"
    ]
   ]
  }
