@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-13",
+ "atualizadoEm": "2026-12-14",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-13"
+  "ate": "2026-12-14"
  },
  "dias": {
   "2023-01-01": [
@@ -35710,6 +35710,26 @@ window.AGENDA = {
     "Partida para Miami, Estados Unidos da América",
     "Base Aérea de Brasília",
     "partida-para-miami-estados-unidos-da-america"
+   ]
+  ],
+  "2026-12-14": [
+   [
+    "10h00",
+    "Cerimônia oficial de chegada dos Líderes do G-20",
+    "Trump National Doral, Miami (EUA)",
+    "cerimonia-oficial-de-chegada-dos-lideres-do-g-20"
+   ],
+   [
+    "10h15",
+    "Fotografia de família",
+    "Trump National Doral, Miami (EUA)",
+    "fotografia-de-familia"
+   ],
+   [
+    "10h30",
+    "Sessão I: “Crescimento e Desregulamentação”",
+    "Sala Plenária -  Trump National Doral, Miami (EUA)",
+    "sessao-i-201ccrescimento-e-desregulamentacao201d"
    ]
   ]
  }
