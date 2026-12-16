@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-14",
+ "atualizadoEm": "2026-12-15",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-14"
+  "ate": "2026-12-15"
  },
  "dias": {
   "2023-01-01": [
@@ -35730,6 +35730,50 @@ window.AGENDA = {
     "Sessão I: “Crescimento e Desregulamentação”",
     "Sala Plenária -  Trump National Doral, Miami (EUA)",
     "sessao-i-201ccrescimento-e-desregulamentacao201d"
+   ]
+  ],
+  "2026-12-15": [
+   [
+    "09h15",
+    "Reunião trilateral com a Presidenta dos Estados Unidos Mexicanos, Claudia Sheinbaum, e o Primeiro-Ministro do Canadá, Mark Carney",
+    "Sala de Bilaterais n.º 8",
+    "reuniao-trilateral-com-a-presidenta-dos-estados-unidos-mexicanos-claudia-sheinbaum-e-o-primeiro-ministro-do-canada-mark-carney"
+   ],
+   [
+    "10h00",
+    "Sessão II: “Abundância Energética”",
+    "Sala Plenária",
+    "sessao-ii-201cabundancia-energetica201d"
+   ],
+   [
+    "12h30",
+    "Reunião bilateral com o Presidente da República Popular da China, Xi Jinping",
+    "Villa Phil Mickelson",
+    "reuniao-bilateral-com-o-presidente-da-republica-popular-da-china-xi-jinping"
+   ],
+   [
+    "13h00",
+    "Sessão III: “Inovação”",
+    "Sala Plenária",
+    "sessao-iii-201cinovacao201d"
+   ],
+   [
+    "15h20",
+    "Cerimônia de transmissão da presidência do G-20 para o Reino Unido",
+    "Sala Plenária",
+    "cerimonia-de-transmissao-da-presidencia-do-g-20-para-o-reino-unido"
+   ],
+   [
+    "16h30",
+    "Reunião com representantes sindicais da Federação Estadunidense do Trabalho e Congresso das Organizações Industriais (AFL-CIO)",
+    "local de hospedagem",
+    "reuniao-com-representantes-sindicais-da-federacao-estadunidense-do-trabalho-e-congresso-das-organizacoes-industriais-afl-cio"
+   ],
+   [
+    "20h20",
+    "Partida para Brasília",
+    "Aeroporto de Miami Homestead",
+    "partida-para-brasilia"
    ]
   ]
  }
