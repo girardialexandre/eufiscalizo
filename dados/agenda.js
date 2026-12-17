@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-16",
+ "atualizadoEm": "2026-12-17",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-16"
+  "ate": "2026-12-17"
  },
  "dias": {
   "2023-01-01": [
@@ -35774,6 +35774,40 @@ window.AGENDA = {
     "Partida para Brasília",
     "Aeroporto de Miami Homestead",
     "partida-para-brasilia"
+   ]
+  ],
+  "2026-12-16": [
+   [
+    "06h30",
+    "Chegada a Brasília",
+    "Base Aérea de Brasília",
+    "chegada-a-brasilia"
+   ]
+  ],
+  "2026-12-17": [
+   [
+    "11h00",
+    "Cerimônia de entrega da Medalha Oswaldo Cruz e de homenagem aos 15 anos da Força Nacional do SUS",
+    "Palácio do Planalto",
+    "cerimonia-de-entrega-da-medalha-oswaldo-cruz-e-de-homenagem-aos-15-anos-da-forca-nacional-do-sus"
+   ],
+   [
+    "13h00",
+    "Almoço com Oficiais-Generais",
+    "Clube Naval de Brasília",
+    "almoco-com-oficiais-generais"
+   ],
+   [
+    "16h30",
+    "Partida para São Paulo",
+    "Base Aérea de Brasília",
+    "partida-para-sao-paulo"
+   ],
+   [
+    "18h00",
+    "Chegada a São Paulo",
+    "Aeroporto de Congonhas",
+    "chegada-a-sao-paulo"
    ]
   ]
  }
