@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-17",
+ "atualizadoEm": "2026-12-18",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-17"
+  "ate": "2026-12-18"
  },
  "dias": {
   "2023-01-01": [
@@ -35808,6 +35808,32 @@ window.AGENDA = {
     "Chegada a São Paulo",
     "Aeroporto de Congonhas",
     "chegada-a-sao-paulo"
+   ]
+  ],
+  "2026-12-18": [
+   [
+    "10h30",
+    "Visita a estandes da ExpoCatadores",
+    "Expo Center Norte, Vila Guilherme – São Paulo",
+    "visita-a-estandes-da-expocatadores"
+   ],
+   [
+    "11h30",
+    "Cerimônia alusiva à ExpoCatadores 2026 e ao Natal dos Catadores e Catadoras",
+    "Expo Center Norte, Vila Guilherme – São Paulo",
+    "cerimonia-alusiva-a-expocatadores-2026-e-ao-natal-dos-catadores-e-catadoras"
+   ],
+   [
+    "16h00",
+    "Cerimônia de entrega de unidades habitacionais do Conjunto Habitacional Silvina Audi e entregas simultâneas do “Minha Casa, Minha Vida”",
+    "Rua Padre Léo Comissari, s/nº – Ferrazópolis, em frente ao Conjunto Habitacional Silvina Audi, São Bernardo do Campo (SP)",
+    "cerimonia-de-entrega-de-unidades-habitacionais-do-conjunto-habitacional-silvina-audi-e-entregas-simultaneas-do-201cminha-casa-minha-vida201d"
+   ],
+   [
+    "18h00",
+    "Cerimônia de filiação do Ministro Guilherme Boulos ao Partido dos Trabalhadores",
+    "Sindicato dos Metalúrgicos do ABC – São Bernardo do Campo (SP)",
+    "cerimonia-de-filiacao-do-ministro-guilherme-boulos-ao-partido-dos-trabalhadores"
    ]
   ]
  }
