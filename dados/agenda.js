@@ -1,11 +1,11 @@
 // Gerado pelo coletor (coletor/coletar.mjs). Não editar à mão.
 // Fonte: agenda oficial do Presidente da República, Palácio do Planalto.
 window.AGENDA = {
- "atualizadoEm": "2026-12-20",
+ "atualizadoEm": "2026-12-21",
  "fonte": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica",
  "cobertura": {
   "de": "2023-01-01",
-  "ate": "2026-12-20"
+  "ate": "2026-12-21"
  },
  "dias": {
   "2023-01-01": [
@@ -35834,6 +35834,26 @@ window.AGENDA = {
     "Cerimônia de filiação do Ministro Guilherme Boulos ao Partido dos Trabalhadores",
     "Sindicato dos Metalúrgicos do ABC – São Bernardo do Campo (SP)",
     "cerimonia-de-filiacao-do-ministro-guilherme-boulos-ao-partido-dos-trabalhadores"
+   ]
+  ],
+  "2026-12-21": [
+   [
+    "09h00",
+    "Ministro da Secretaria de Comunicação Social da Presidência da República, Sidônio Palmeira",
+    "Palácio da Alvorada",
+    "ministro-da-secretaria-de-comunicacao-social-da-presidencia-da-republica-sidonio-palmeira"
+   ],
+   [
+    "10h30",
+    "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
+    "Palácio da Alvorada",
+    "chefe-do-gabinete-pessoal-do-presidente-da-republica-oswaldo-malatesta"
+   ],
+   [
+    "16h00",
+    "Confraternização de Natal dos Funcionários das Residências Oficiais",
+    "Residência Oficial da Granja do Torto",
+    "confraternizacao-de-natal-dos-funcionarios-das-residencias-oficiais"
    ]
   ]
  }
